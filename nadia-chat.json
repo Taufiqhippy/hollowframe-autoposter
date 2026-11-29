@@ -1,15 +1,8 @@
 {
   "assistant": "Nadia-Asisten AI",
   "office": "Kantor Ai - Bebas Kreasi",
-  "updated_at": "2026-11-29 13:48 WITA",
+  "updated_at": "2026-11-29 13:57 WITA",
   "messages": [
-    {
-      "id": "bos_1795268812171",
-      "sender": "bos",
-      "time": "21:46 WITA",
-      "text": "Set semua Karyawam sesuai waktu Gorontalo Pukul 23:45 Hingga Waktu sebelum subuh itu tidur yah, tambahkan 2 ruangan Asrama Karyawan Laki Laki dan Perempuan, punya tempat tidur susun dan tidur di tempat tidur masing masing, dipisah kamar tidur berdasarkan gender, dan punya kasur tidur masing masing",
-      "status": "done"
-    },
     {
       "id": "nadia_1795269016",
       "sender": "nadia",
@@ -422,12 +415,19 @@
       "time": "13:48 WITA",
       "text": "Rekap Harian Mode Hemat Token 3 Siklus (Sabtu, 28 Nov 2026 — Tuntas 100%):\n• Siklus 1 (Pagi): DeadFrame P19 (IG), Hollow Frame S02E18 (FB), WildLogic E21 (FB), Paket Shopee Video #1 (#10 ROBOT M206 Video Asli -> Telegram #69), Threads #01-#03.\n• Siklus 2 (Siang): DeadFrame P20 Finale (IG), Hollow Frame S02E19 Finale (FB), WildLogic E22 (FB), Paket Shopee Video #2 (#03 GOOJODOQ Mini Powerbank Video Asli -> Telegram #70), Threads #04-#06.\n• Siklus 3 (Sore — Full Compilation Hemat Kredit!): 3 Video Panjang 16:9 Full Compilation (DeadFrame Zombie P11-P20, Hollow Frame Coin Laundry Full, WildLogic 4 Survival Full) selesai dirender + IG/FB Sore & Threads #07-#09 (9/9 tuntas, tanpa Shopee Video sore sesuai aturan baru).\nStandby malam nol-kredit menuju Laporan Mingguan PDF Minggu pukul 08:00 WITA & Siklus 1 Pagi pukul 07:00 WITA!",
       "status": "done"
+    },
+    {
+      "id": "nadia_1795931861",
+      "sender": "nadia",
+      "time": "13:57 WITA",
+      "text": "Laporan Minggu Siang (29 Nov 2026 — Mode Hemat Token 3 Siklus):\n• Laporan Progres Mingguan PDF (2026-11-29) sudah terkirim ke Telegram Bos (#71)!\n• 2 Paket Shopee Video Minggu (Pagi & Siang — 100% Video Unboxing Asli): #04 Proyektor Mini YG300 & #11 Stand Laptop Aluminium 7 Tingkat sudah terkirim ke Telegram!\n• 3 Full Compilation 16:9 (DeadFrame Zombie P11-P20, Hollow Frame Coin Laundry Full, WildLogic 4 Survival) & Threads Batch Minggu sudah selesai.\nStandby nol-kredit menuju Siklus 3 Sore pukul 17:00 WITA!",
+      "status": "done"
     }
   ],
   "broadcast": {
-    "id": "bc_1795931335",
-    "text": "Mode Hemat Token 3 Siklus Sabtu 28 Nov TUNTAS 100%! Besok pagi jam 07:00 & Laporan PDF jam 08:00 WITA ya tim!",
+    "id": "bc_1795931861",
+    "text": "Laporan PDF Mingguan & 2 Paket Shopee Video Minggu terkirim! Siap-siap Siklus 3 Sore jam 17:00 WITA ya tim!",
     "action": "announce",
-    "time": "13:48 WITA"
+    "time": "13:57 WITA"
   }
 }
