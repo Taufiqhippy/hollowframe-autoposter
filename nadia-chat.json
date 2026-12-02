@@ -1,15 +1,8 @@
 {
   "assistant": "Nadia-Asisten AI",
   "office": "Kantor Ai - Bebas Kreasi",
-  "updated_at": "2026-11-29 13:57 WITA",
+  "updated_at": "2026-12-02 23:27 WITA",
   "messages": [
-    {
-      "id": "nadia_1795269016",
-      "sender": "nadia",
-      "time": "21:50 WITA",
-      "text": "Sudah jadi & langsung LIVE, Bos! 🛏️🌙\\n\\n1) 2 Ruangan Asrama Terpisah Gender sudah dibangun di Kantor 3D:\\n- 🛏️ Asrama Putra (untuk Reno, Raka, Bima, Fajar)\\n- 🛏️ Asrama Putri (untuk Nadia, Sora, Dina, Lina)\\nMasing-masing dilengkapi 2 tempat tidur susun (total 4 kasur sendiri-sendiri + bantal + selimut + tangga kayu) sehingga tiap karyawan tidur di kasur masing-masing!\\n\\n2) Jadwal Tidur Otomatis (Gorontalo WITA): Setiap pukul 23:45 sampai sebelum Subuh (04:21 WITA), seluruh karyawan otomatis berjalan ke asrama sesuai gender dan berbaring tidur di kasurnya, lalu otomatis bangun saat Subuh untuk Sholat di Musholla!\\n\\n3) Ada juga tombol 🌙 Simulasi Tidur di bar atas kalau Bos mau langsung mengetesnya sekarang: https://taufiqhippy.github.io/hollowframe-autoposter/office-3d.html?v=6",
-      "status": "done"
-    },
     {
       "id": "bos_1795269695642",
       "sender": "bos",
@@ -422,12 +415,19 @@
       "time": "13:57 WITA",
       "text": "Laporan Minggu Siang (29 Nov 2026 — Mode Hemat Token 3 Siklus):\n• Laporan Progres Mingguan PDF (2026-11-29) sudah terkirim ke Telegram Bos (#71)!\n• 2 Paket Shopee Video Minggu (Pagi & Siang — 100% Video Unboxing Asli): #04 Proyektor Mini YG300 & #11 Stand Laptop Aluminium 7 Tingkat sudah terkirim ke Telegram!\n• 3 Full Compilation 16:9 (DeadFrame Zombie P11-P20, Hollow Frame Coin Laundry Full, WildLogic 4 Survival) & Threads Batch Minggu sudah selesai.\nStandby nol-kredit menuju Siklus 3 Sore pukul 17:00 WITA!",
       "status": "done"
+    },
+    {
+      "id": "nadia_1796225254",
+      "sender": "nadia",
+      "time": "23:27 WITA",
+      "text": "Laporan Malam (Rabu, 2 Des 2026 — Mode Hemat Token 3 Siklus):\n• Paket Shopee Video Asli #08 JAMTREND Smartwatch S11 AMOLED berhasil terkirim ke Telegram!\n• 2 Reels Facebook Kaya Studio (Bus Malam 404 Finale & Fisika Lift Jatuh) + 3 utas Threads @kaya.studio26 (Awal Desember) terbit otomatis.\n• Kantor AI tersinkronisasi live. Standby nol-kredit menuju Kamis, 3 Des pukul 07:00 WITA!",
+      "status": "done"
     }
   ],
   "broadcast": {
-    "id": "bc_1795931861",
-    "text": "Laporan PDF Mingguan & 2 Paket Shopee Video Minggu terkirim! Siap-siap Siklus 3 Sore jam 17:00 WITA ya tim!",
+    "id": "bc_1796225254",
+    "text": "Batch 2 Desember tuntas super hemat kredit! Siap lanjut jadwal 3 Siklus Kamis jam 07:00 pagi tim!",
     "action": "announce",
-    "time": "13:57 WITA"
+    "time": "23:27 WITA"
   }
 }
