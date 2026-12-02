@@ -1,15 +1,8 @@
 {
   "assistant": "Nadia-Asisten AI",
   "office": "Kantor Ai - Bebas Kreasi",
-  "updated_at": "2026-12-02 23:27 WITA",
+  "updated_at": "2026-12-03 07:22 WITA",
   "messages": [
-    {
-      "id": "bos_1795269695642",
-      "sender": "bos",
-      "time": "22:01 WITA",
-      "text": "Kok hasil TTS di postingan terbaru Racun Belanja terdengar berbeda setiap scene? Gunakan 1 karakter suara aja dalam 1 video, jadi terdengar aneh jika di campur campur, kedepan di perbaiki",
-      "status": "done"
-    },
     {
       "id": "nadia_1795269799",
       "sender": "nadia",
@@ -422,12 +415,19 @@
       "time": "23:27 WITA",
       "text": "Laporan Malam (Rabu, 2 Des 2026 — Mode Hemat Token 3 Siklus):\n• Paket Shopee Video Asli #08 JAMTREND Smartwatch S11 AMOLED berhasil terkirim ke Telegram!\n• 2 Reels Facebook Kaya Studio (Bus Malam 404 Finale & Fisika Lift Jatuh) + 3 utas Threads @kaya.studio26 (Awal Desember) terbit otomatis.\n• Kantor AI tersinkronisasi live. Standby nol-kredit menuju Kamis, 3 Des pukul 07:00 WITA!",
       "status": "done"
+    },
+    {
+      "id": "nadia_1796253770",
+      "sender": "nadia",
+      "time": "07:22 WITA",
+      "text": "Laporan Siklus 1 Pagi (Kamis, 3 Des 2026 — Mode Hemat Token 3 Siklus Tuntas 100%):\n• DeadFrame: Arc Baru Abyss Trench P1 (DeadFrame_Trench_P1_EN.mp4 siap antre YT)\n• Hollow Frame: Arc Baru Kereta Terakhir Stasiun Nol S02E20 live di FB Kaya Studio (122108509959558852)\n• WildLogic: E23 Mitos Lari Zig-Zag Buaya live di FB Kaya Studio (122108510169558852)\n• Paket Shopee Video Pagi #1 (#09 Lampu Meja LED 3 Warna — 100% Video Demo Asli): Terkirim ke Telegram (#75)\n• Threads @kaya.studio26: Batch Pagi #01-#03 terbit otomatis.\nStandby nol-kredit menuju Siklus 2 Siang pukul 12:00 WITA!",
+      "status": "done"
     }
   ],
   "broadcast": {
-    "id": "bc_1796225254",
-    "text": "Batch 2 Desember tuntas super hemat kredit! Siap lanjut jadwal 3 Siklus Kamis jam 07:00 pagi tim!",
+    "id": "bc_1796253770",
+    "text": "Siklus 1 Kamis Pagi 3 Des beres 100%! Lanjut persiapan Siklus 2 Siang jam 12:00 WITA ya tim!",
     "action": "announce",
-    "time": "23:27 WITA"
+    "time": "07:22 WITA"
   }
 }
