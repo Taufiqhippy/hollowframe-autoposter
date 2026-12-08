@@ -130,23 +130,11 @@
     #labels-layer { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 10; }
     .emp-tag-3d {
       position: absolute; transform: translate(-50%, -100%);
-      background: rgba(15, 23, 42, 0.78);
-      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(15, 23, 42, 0.16);
       padding: 1.5px 6px; border-radius: 999px;
-    }
-    .emp-work-pill {
-      position: absolute; transform: translate(-50%, -100%);
-      background: rgba(255, 255, 255, 0.93);
-      color: #0f172a;
-      border: 1px solid rgba(14, 165, 233, 0.4);
-      padding: 1.5px 6px; border-radius: 7px;
-      font-size: 9px; font-weight: 700; white-space: nowrap;
-      pointer-events: none;
-      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14);
-    }
-    .hide-tags .emp-work-pill { display: none !important; }
-      font-size: 0.58rem; font-weight: 700; color: #f8fafc;
-      white-space: nowrap; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.18);
+      font-size: 9px; font-weight: 700; color: #0f172a;
+      white-space: nowrap; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
     }
     #labels-layer.hide-tags .emp-tag-3d { display: none !important; }
     .nadia-speech {
@@ -1071,19 +1059,14 @@
       root.rotation.y = 0;
       scene.add(root);
 
-      // Clean Name-Divisi tag + subtle Live Work Activity Pill
+      // Clean Name-Divisi tag ONLY (no activity text above head)
       const tagEl = document.createElement('div');
       tagEl.className = 'emp-tag-3d';
       tagEl.textContent = spec.tag;
       labelsLayer.appendChild(tagEl);
 
-      const workPillEl = document.createElement('div');
-      workPillEl.className = 'emp-work-pill';
-      workPillEl.textContent = spec.floor2 ? '📊 Menganalisis tren live...' : '⌨️ Sedang bekerja...';
-      labelsLayer.appendChild(workPillEl);
-
       employees[spec.id] = {
-        id: spec.id, spec, root, bodyPivot, upper, leftLeg, rightLeg, leftArm, rightArm, headGroup, prop, tagEl, workPillEl,
+        id: spec.id, spec, root, bodyPivot, upper, leftLeg, rightLeg, leftArm, rightArm, headGroup, prop, tagEl,
         seatPos, baseY,
         state: 'working', // 'working' | 'walking' | 'activity' | 'sholat'
         activityType: 'work',
@@ -1695,34 +1678,12 @@
         emp.bodyPivot.rotation.x = THREE.MathUtils.lerp(emp.bodyPivot.rotation.x, targetPivotX, 0.12);
         emp.bodyPivot.position.y = THREE.MathUtils.lerp(emp.bodyPivot.position.y, targetBodyY, 0.14);
 
-        // Position clean Name-Divisi tag + Live Work Activity Pill smoothly above head (supports Floor 1 & Floor 2!)
+        // Position clean Name-Divisi tag ONLY smoothly above head (supports Floor 1 & Floor 2)
         const headY = emp.root.position.y + 2.25 + emp.bodyPivot.position.y;
         const tp = project(new THREE.Vector3(emp.root.position.x, headY, emp.root.position.z));
         emp.tagEl.style.left = tp.x + 'px';
         emp.tagEl.style.top = tp.y + 'px';
         emp.tagEl.style.display = tp.vis ? 'block' : 'none';
-
-        if (emp.workPillEl) {
-          let pillTxt = emp.activityText || '⌨️ Sedang bekerja...';
-          if (emp.state === 'working') {
-            if (emp.id === 'analyst_ln') pillTxt = `🌍 Riset US: ${usTop}`;
-            else if (emp.id === 'analyst_dn') pillTxt = `🇮🇩 Cek tren: ${idTop}`;
-            else if (emp.id === 'analyst_product') pillTxt = `📊 Top: ${prTop}`;
-            else if (emp.id === 'deadframe') pillTxt = '🎬 Edit komik EN...';
-            else if (emp.id === 'hollowframe') pillTxt = '👻 Render horor...';
-            else if (emp.id === 'wildlogic') pillTxt = '🌿 Susun fakta sains...';
-            else if (emp.id === 'racunbelanja') pillTxt = '🛍️ Cut video demo asli';
-            else if (emp.id === 'threads') pillTxt = '🧵 Jadwal 9 utas/hari';
-            else if (emp.id === 'tts_studio') pillTxt = '🎙️ Rekam Gemini 3.8 TTS';
-            else if (emp.id === 'assistant') pillTxt = '🧠 Pantau 3 siklus live';
-            else pillTxt = '⌨️ Mengetik & koordinasi';
-          }
-          emp.workPillEl.textContent = pillTxt;
-          const wp = project(new THREE.Vector3(emp.root.position.x, headY + 0.36, emp.root.position.z));
-          emp.workPillEl.style.left = wp.x + 'px';
-          emp.workPillEl.style.top = wp.y + 'px';
-          emp.workPillEl.style.display = (tp.vis && (emp.spec.floor2 || emp.state !== 'working')) ? 'block' : 'none';
-        }
 
         // Position Nadia's broadcast speech bubble cleanly above her name tag
         if (emp.id === 'assistant' && nadiaBubbleEl.classList.contains('show')) {
