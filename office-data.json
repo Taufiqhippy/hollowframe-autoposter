@@ -2,13 +2,13 @@
   "office_name": "Kantor Ai - Bebas Kreasi",
   "tagline": "Pusat Kendali Otomatisasi Multi-Channel & Tim Karyawan AI",
   "date": "2026-12-09",
-  "updated_at": "09 Dec 2026, 01:13 WITA",
+  "updated_at": "09 Dec 2026, 01:28 WITA",
   "summary": {
     "total_slots": 36,
     "total_done": 0,
     "total_pending": 36,
     "completion_pct": 0,
-    "active_employees": 10,
+    "active_employees": 13,
     "open_slots": 1
   },
   "assistant": {
@@ -72,6 +72,57 @@
         "used_by": "Tech News & Narasi Edukasi"
       }
     ]
+  },
+  "trends_live": {
+    "us_keywords": [
+      "hal hershfelt",
+      "villarreal vs sabah",
+      "iran war",
+      "viking vs feyenoord",
+      "jordon hankins",
+      "perijove covid 19"
+    ],
+    "id_keywords": [
+      "al nasr",
+      "jadwal ucl",
+      "fc barcelona femení vs rcd espanyol",
+      "aek athens",
+      "jadwal persita",
+      "iwan bule"
+    ],
+    "top_products": [
+      {
+        "code": "#01",
+        "title": "Goojodoq Kipas Turbo GFS001 100 Gear High-Speed Digital Fan",
+        "meta": "Rp89.900 • 🔥 10RB+ Terjual",
+        "score": 105
+      },
+      {
+        "code": "#03",
+        "title": "GOOJODOQ 5000mAh Mini Powerbank Built-in Cable Type-C & Lightning",
+        "meta": "Rp89.000 • 🔥 10RB+ Terjual",
+        "score": 105
+      },
+      {
+        "code": "#07",
+        "title": "Monster XKT08 TWS Bluetooth V5.4 Gaming Music Earphone Wireless",
+        "meta": "Rp159.000 • 🔥 10RB+ Terjual",
+        "score": 105
+      },
+      {
+        "code": "#09",
+        "title": "Lampu Meja LED Belajar 3 Warna USB Rechargeable Lipat Eye-Care",
+        "meta": "Rp50.000 • 🔥 10RB+ Terjual",
+        "score": 105
+      },
+      {
+        "code": "#10",
+        "title": "ROBOT Mouse Wireless M206 2.4GHz Optical 1600DPI Presisi Tinggi",
+        "meta": "Rp57.999 • 🔥 10RB+ Terjual",
+        "score": 105
+      }
+    ],
+    "updated_at": "2026-12-09 01:16:06 WITA"
   },
   "rooms": [
     {
@@ -203,6 +254,45 @@
       "target_today": 12,
       "current_task": "Menerima caption dari Sora AI: 8x Soft-Selling (3–5 foto + link) & 4x Engagement tanpa link.",
       "accent": "#06b6d4"
+    },
+    {
+      "id": "analyst_ln",
+      "room_name": "Lt. 2 — Divisi Analis Konten LN",
+      "employee_name": "Kevin AI (Analis Konten LN)",
+      "role": "Analis Tren Konten Luar Negeri (US/UK/Global)",
+      "avatar": "🌍",
+      "status": "online",
+      "status_label": "Riset US/Global Live",
+      "done_today": 1,
+      "target_today": 1,
+      "current_task": "Memantau YouTube US & Google Trends US (hal hershfelt, villarreal vs sabah, iran war, viking vs feyenoord) untuk DeadFrame, Hollow Frame, & WildLogic (100% EN).",
+      "accent": "#3b82f6"
+    },
+    {
+      "id": "analyst_dn",
+      "room_name": "Lt. 2 — Divisi Analis Konten DN",
+      "employee_name": "Sinta AI (Analis Konten DN)",
+      "role": "Analis Tren Konten Dalam Negeri (Indonesia)",
+      "avatar": "🇮🇩",
+      "status": "online",
+      "status_label": "Riset Indonesia Live",
+      "done_today": 1,
+      "target_today": 1,
+      "current_task": "Memantau tren konten Indonesia (al nasr, jadwal ucl, fc barcelona femení vs rcd espanyol, aek athens) untuk FB Kaya Studio, IG @kaya.studio26, & Threads.",
+      "accent": "#ec4899"
+    },
+    {
+      "id": "analyst_product",
+      "room_name": "Lt. 2 — Divisi Produk Analis",
+      "employee_name": "Dimas AI (Produk Analis)",
+      "role": "Analis Produk Viral Shopee & Affiliate",
+      "avatar": "📊",
+      "status": "online",
+      "status_label": "Audit Katalog Live",
+      "done_today": 1,
+      "target_today": 1,
+      "current_task": "Rekomendasi produk teratas hari ini: #01 Goojodoq Kipas Turbo GFS001 100 Gear H (Rp89.900 • 🔥 10RB+ Terjual).",
+      "accent": "#f59e0b"
     },
     {
       "id": "tiktok_wait",
