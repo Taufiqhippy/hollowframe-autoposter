@@ -563,6 +563,7 @@
     });
     scene.add(f2Group);
 
+    let LIVE_DATA = null;
     function drawLiveTrendWall(tSec) {
       const ctx = trendCtx;
       ctx.fillStyle = '#0f172a';
@@ -1440,7 +1441,6 @@
     setInterval(scheduleBehavior, 4600);
 
     // --- 9. LIVE DATA & INSPECTOR ---
-    let LIVE_DATA = null;
     async function loadOfficeData() {
       try {
         const res = await fetch('office-data.json?t=' + Date.now());
