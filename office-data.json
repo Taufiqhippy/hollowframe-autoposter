@@ -2,7 +2,7 @@
   "office_name": "Kantor Ai - Bebas Kreasi",
   "tagline": "Pusat Kendali Otomatisasi Multi-Channel & Tim Karyawan AI",
   "date": "2026-12-08",
-  "updated_at": "08 Dec 2026, 22:12 WITA",
+  "updated_at": "08 Dec 2026, 23:12 WITA",
   "summary": {
     "total_slots": 36,
     "total_done": 5,
@@ -772,7 +772,7 @@
       "subs": 1,
       "delta_subs": 0,
       "views": 3,
-      "videos": 6
+      "videos": 7
     },
     {
       "key": "fb_kayastudio",
