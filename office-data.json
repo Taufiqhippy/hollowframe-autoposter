@@ -2,7 +2,7 @@
   "office_name": "Kantor Ai - Bebas Kreasi",
   "tagline": "Pusat Kendali Otomatisasi Multi-Channel & Tim Karyawan AI",
   "date": "2026-12-10",
-  "updated_at": "10 Dec 2026, 06:05 WITA",
+  "updated_at": "10 Dec 2026, 07:02 WITA",
   "summary": {
     "total_slots": 36,
     "total_done": 0,
@@ -75,20 +75,20 @@
   },
   "trends_live": {
     "us_keywords": [
-      "boeing 777",
-      "rivian",
-      "christmasville rock hill santa dispute",
-      "taye diggs",
-      "rahm emanuel",
-      "bangladesh"
+      "boomer esiason",
+      "nasdaq composite",
+      "sheriff country spinoff news",
+      "9th circuit venezuelan tps ruling",
+      "damian hurley",
+      "venezuela"
     ],
     "id_keywords": [
-      "fomc",
-      "bwf world tour finals 2026",
-      "borneo fc",
-      "isya hari ini",
-      "jadwal isya",
-      "keuangan"
+      "borussia dortmund vs inter milan standings",
+      "liverpool f.c. vs fc porto standings",
+      "jakub kiwior",
+      "nicolò tresoldi",
+      "berapa hari lagi puasa 2027",
+      "klasemen borussia dortmund vs inter milan"
     ],
     "top_products": [
       {
@@ -122,7 +122,7 @@
         "score": 105
       }
     ],
-    "updated_at": "2026-12-09 21:00:44 WITA"
+    "updated_at": "2026-12-10 06:45:10 WITA"
   },
   "rooms": [
     {
@@ -265,7 +265,7 @@
       "status_label": "Riset US/Global Live",
       "done_today": 1,
       "target_today": 1,
-      "current_task": "Memantau YouTube US & Google Trends US (boeing 777, rivian, christmasville rock hill santa dispute, taye diggs) untuk DeadFrame, Hollow Frame, & WildLogic (100% EN).",
+      "current_task": "Memantau YouTube US & Google Trends US (boomer esiason, nasdaq composite, sheriff country spinoff news, 9th circuit venezuelan tps ruling) untuk DeadFrame, Hollow Frame, & WildLogic (100% EN).",
       "accent": "#3b82f6"
     },
     {
@@ -278,7 +278,7 @@
       "status_label": "Riset Indonesia Live",
       "done_today": 1,
       "target_today": 1,
-      "current_task": "Memantau tren konten Indonesia (fomc, bwf world tour finals 2026, borneo fc, isya hari ini) untuk FB Kaya Studio, IG @kaya.studio26, & Threads.",
+      "current_task": "Memantau tren konten Indonesia (borussia dortmund vs inter milan standings, liverpool f.c. vs fc porto standings, jakub kiwior, nicolò tresoldi) untuk FB Kaya Studio, IG @kaya.studio26, & Threads.",
       "accent": "#ec4899"
     },
     {
@@ -845,7 +845,7 @@
       "name": "YT: WildLogic",
       "subs": 2,
       "delta_subs": 0,
-      "views": 6367,
+      "views": 6399,
       "videos": 24
     },
     {
