@@ -1,15 +1,8 @@
 {
   "assistant": "Nadia-Asisten AI",
   "office": "Kantor Ai - Bebas Kreasi",
-  "updated_at": "2026-12-09 17:07 WITA",
+  "updated_at": "06:01 WITA",
   "messages": [
-    {
-      "id": "bos_1795271223090",
-      "sender": "bos",
-      "time": "22:27 WITA",
-      "text": "Oke gass kamu atur yang terbaik, buat makin lengkap",
-      "status": "done"
-    },
     {
       "id": "nadia_1795271428",
       "sender": "nadia",
@@ -422,6 +415,13 @@
       "time": "17:07 WITA",
       "text": "Rekap Penutup Harian Autopilot (Rabu, 9 Desember 2026 — 100% ALL-GREEN DI SEMUA PLATFORM!): (1) 12/12 Video YouTube LIVE hari ini di 4 channel (termasuk 4 Video Panjang 16:9 Sore: DeadFrame Zombie Outbreak FULL https://youtu.be/U8VKwu8RANA, HollowFrame Coin Laundry FULL https://youtu.be/E0kRnpSOUfI, WildLogic Vol.1 https://youtu.be/J4LAi2dSaX0, Racun Belanja Vol.3 https://youtu.be/OhRcgKVTu-g), (2) Instagram @kaya.studio26 LIVE 3/3 Reels (Sore #3: 18473341642139835), (3) Facebook Kaya Studio LIVE 5 Reels (Sore #3: 122111677785558852), (4) Threads @kaya.studio26 genap 9/9 utas, (5) 2 Paket Shopee Video 100% video asli terkirim ke Telegram Pagi (#01 msg #82) & Siang (#03 msg #83), tanpa pengiriman Sore, (6) Kantor Ai tersinkron ke GitHub Pages. Nadia standby hemat kredit hingga Siklus 1 Pagi besok (07:00 WITA).",
       "status": "done"
+    },
+    {
+      "id": "bos_1796853705144",
+      "sender": "bos",
+      "time": "06:01 WITA",
+      "text": "Cek Nadia, saya mau cek apakah kamu terhubung? Sebab saya bru memindahkanmu ke VPS",
+      "status": "pending"
     }
   ],
   "broadcast": {
