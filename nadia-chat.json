@@ -1,15 +1,8 @@
 {
   "assistant": "Nadia-Asisten AI",
   "office": "Kantor Ai - Bebas Kreasi",
-  "updated_at": "2026-12-10 06:02 WITA",
+  "updated_at": "06:06 WITA",
   "messages": [
-    {
-      "id": "bos_1795271441667",
-      "sender": "bos",
-      "time": "22:30 WITA",
-      "text": "Dan posisi tidur di atur, kepalanya tidak di bantal dan keluar dari kasur😥, buat realistis dan natural, sesuaikan posisi tidur mereka dan aktifitas lainnya",
-      "status": "done"
-    },
     {
       "id": "nadia_1795271580",
       "sender": "nadia",
@@ -422,6 +415,13 @@
       "time": "06:02 WITA",
       "text": "Siap Bos Taufiq! Pesan Bos sudah Nadia terima di server VPS 24/7 dan akan segera ditindaklanjuti.",
       "status": "done"
+    },
+    {
+      "id": "bos_1796854013078",
+      "sender": "bos",
+      "time": "06:06 WITA",
+      "text": "Coba apakah sekarang kita terhubung?",
+      "status": "pending"
     }
   ],
   "broadcast": {
