@@ -1,15 +1,8 @@
 {
   "assistant": "Nadia-Asisten AI",
   "office": "Kantor Ai - Bebas Kreasi",
-  "updated_at": "06:06 WITA",
+  "updated_at": "2026-12-10 06:06 WITA",
   "messages": [
-    {
-      "id": "nadia_1795271580",
-      "sender": "nadia",
-      "time": "22:33 WITA",
-      "text": "Sudah saya betulkan presisi, Bos! 🛏️✨\\n\\nTadi arah rotasi tidurnya terbalik sehingga kepalanya meleset keluar dari ujung kasur. Sekarang sudah saya kalibrasi ulang koordinat 3D-nya:\\n- Seluruh 10 karyawan berbaring telentang rapi DI DALAM kasur masing-masing (kasur bawah, atas, & single tengah)\\n- Kepala pas menempel di atas bantal, kaki rapi di ujung bawah kasur, dengan gerakan napas lembut saat tidur!\\n- Posisi duduk di Game Console, Makan, Perpustakaan, Gym, & Sholat di Musholla juga sudah sejajar pas dengan TV/meja/mihrab.\\n\\nSilakan langsung tes klik 🌙 Simulasi Tidur di: https://taufiqhippy.github.io/hollowframe-autoposter/office-3d.html?v=9",
-      "status": "done"
-    },
     {
       "id": "bos_1795271731376",
       "sender": "bos",
@@ -421,7 +414,14 @@
       "sender": "bos",
       "time": "06:06 WITA",
       "text": "Coba apakah sekarang kita terhubung?",
-      "status": "pending"
+      "status": "done"
+    },
+    {
+      "id": "nadia_1796854018",
+      "sender": "nadia",
+      "time": "06:06 WITA",
+      "text": "Siap Bos Taufiq! Pesan Bos sudah Nadia terima di server VPS 24/7 dan akan segera ditindaklanjuti.",
+      "status": "done"
     }
   ],
   "broadcast": {
