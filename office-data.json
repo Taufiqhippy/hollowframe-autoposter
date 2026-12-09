@@ -2,7 +2,7 @@
   "office_name": "Kantor Ai - Bebas Kreasi",
   "tagline": "Pusat Kendali Otomatisasi Multi-Channel & Tim Karyawan AI",
   "date": "2026-12-09",
-  "updated_at": "09 Dec 2026, 08:13 WITA",
+  "updated_at": "09 Dec 2026, 09:13 WITA",
   "summary": {
     "total_slots": 36,
     "total_done": 4,
@@ -835,8 +835,8 @@
     {
       "key": "UCNq0apoZrRa7NAzImmNA7mw",
       "name": "YT: Hollow Frame",
-      "subs": 3,
-      "delta_subs": 0,
+      "subs": 4,
+      "delta_subs": 1,
       "views": 1204,
       "videos": 18
     },
