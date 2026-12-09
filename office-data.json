@@ -2,7 +2,7 @@
   "office_name": "Kantor Ai - Bebas Kreasi",
   "tagline": "Pusat Kendali Otomatisasi Multi-Channel & Tim Karyawan AI",
   "date": "2026-12-09",
-  "updated_at": "09 Dec 2026, 20:46 WITA",
+  "updated_at": "09 Dec 2026, 21:00 WITA",
   "summary": {
     "total_slots": 36,
     "total_done": 13,
@@ -75,34 +75,22 @@
   },
   "trends_live": {
     "us_keywords": [
-      "tax",
-      "star wars: starfighter",
-      "houston basketball",
-      "universitario - alianza lima",
-      "wwe star bronson reed passes",
-      "tony stewart racing jegs partnership"
+      "boeing 777",
+      "rivian",
+      "christmasville rock hill santa dispute",
+      "taye diggs",
+      "rahm emanuel",
+      "bangladesh"
     ],
     "id_keywords": [
-      "america de cali",
-      "aturan",
-      "beras",
-      "real madrid c.f.",
-      "fc barcelona vs man city standings",
-      "manchester united f.c. vs rb leipzig standings"
+      "fomc",
+      "bwf world tour finals 2026",
+      "borneo fc",
+      "isya hari ini",
+      "jadwal isya",
+      "keuangan"
     ],
     "top_products": [
-      {
-        "code": "#01",
-        "title": "Goojodoq Kipas Turbo GFS001 100 Gear High-Speed Digital Fan",
-        "meta": "Rp89.900 • 🔥 10RB+ Terjual",
-        "score": 105
-      },
-      {
-        "code": "#03",
-        "title": "GOOJODOQ 5000mAh Mini Powerbank Built-in Cable Type-C & Lightning",
-        "meta": "Rp89.000 • 🔥 10RB+ Terjual",
-        "score": 105
-      },
       {
         "code": "#07",
         "title": "Monster XKT08 TWS Bluetooth V5.4 Gaming Music Earphone Wireless",
@@ -120,9 +108,21 @@
         "title": "ROBOT Mouse Wireless M206 2.4GHz Optical 1600DPI Presisi Tinggi",
         "meta": "Rp57.999 • 🔥 10RB+ Terjual",
         "score": 105
+      },
+      {
+        "code": "#12",
+        "title": "OLIKE Bluetooth Speaker SF8 5W Bass TWS LED Ambient Light IPX4",
+        "meta": "Rp105.501 • 🔥 10RB+ Terjual",
+        "score": 105
+      },
+      {
+        "code": "#16",
+        "title": "MOFii Mouse Wireless Gaming Rechargeable Type-C 1600DPI RGB Light P6",
+        "meta": "Rp109.900 • 🔥 10RB+ Terjual",
+        "score": 105
       }
     ],
-    "updated_at": "2026-12-09 07:00:55 WITA"
+    "updated_at": "2026-12-09 21:00:44 WITA"
   },
   "rooms": [
     {
@@ -265,7 +265,7 @@
       "status_label": "Riset US/Global Live",
       "done_today": 1,
       "target_today": 1,
-      "current_task": "Memantau YouTube US & Google Trends US (tax, star wars: starfighter, houston basketball, universitario - alianza lima) untuk DeadFrame, Hollow Frame, & WildLogic (100% EN).",
+      "current_task": "Memantau YouTube US & Google Trends US (boeing 777, rivian, christmasville rock hill santa dispute, taye diggs) untuk DeadFrame, Hollow Frame, & WildLogic (100% EN).",
       "accent": "#3b82f6"
     },
     {
@@ -278,7 +278,7 @@
       "status_label": "Riset Indonesia Live",
       "done_today": 1,
       "target_today": 1,
-      "current_task": "Memantau tren konten Indonesia (america de cali, aturan, beras, real madrid c.f.) untuk FB Kaya Studio, IG @kaya.studio26, & Threads.",
+      "current_task": "Memantau tren konten Indonesia (fomc, bwf world tour finals 2026, borneo fc, isya hari ini) untuk FB Kaya Studio, IG @kaya.studio26, & Threads.",
       "accent": "#ec4899"
     },
     {
@@ -291,7 +291,7 @@
       "status_label": "Audit Katalog Live",
       "done_today": 1,
       "target_today": 1,
-      "current_task": "Rekomendasi produk teratas hari ini: #01 Goojodoq Kipas Turbo GFS001 100 Gear H (Rp89.900 • 🔥 10RB+ Terjual).",
+      "current_task": "Rekomendasi produk teratas hari ini: #07 Monster XKT08 TWS Bluetooth V5.4 Gamin (Rp159.000 • 🔥 10RB+ Terjual).",
       "accent": "#f59e0b"
     },
     {
@@ -846,7 +846,7 @@
       "subs": 2,
       "delta_subs": 0,
       "views": 6367,
-      "videos": 24
+      "videos": 23
     },
     {
       "key": "UCNWJYI4-oRGUGf2WzEmV-gg",
