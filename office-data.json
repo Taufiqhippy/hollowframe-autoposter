@@ -2,7 +2,7 @@
   "office_name": "Kantor Ai - Bebas Kreasi",
   "tagline": "Pusat Kendali Otomatisasi Multi-Channel & Tim Karyawan AI",
   "date": "2026-12-11",
-  "updated_at": "11 Dec 2026, 06:35 WITA",
+  "updated_at": "11 Dec 2026, 07:35 WITA",
   "summary": {
     "total_slots": 36,
     "total_done": 0,
@@ -75,20 +75,20 @@
   },
   "trends_live": {
     "us_keywords": [
-      "boomer esiason",
-      "nasdaq composite",
-      "sheriff country spinoff news",
-      "9th circuit venezuelan tps ruling",
-      "damian hurley",
-      "venezuela"
+      "temporary protected status lebanon ended",
+      "cboe volatility index",
+      "real sociedad contra torreense",
+      "dolar a peso",
+      "elgin shooting",
+      "wi-w vs pakw"
     ],
     "id_keywords": [
-      "borussia dortmund vs inter milan standings",
-      "liverpool f.c. vs fc porto standings",
-      "jakub kiwior",
-      "nicolò tresoldi",
-      "berapa hari lagi puasa 2027",
-      "klasemen borussia dortmund vs inter milan"
+      "sint-truidense vv vs ajax",
+      "bpjs ketenagakerjaan",
+      "getafe vs inter club d'escaldes",
+      "cruz azul",
+      "ac milan vs sunderland a.f.c. standings",
+      "leicester vs sheff wed"
     ],
     "top_products": [
       {
@@ -122,7 +122,7 @@
         "score": 105
       }
     ],
-    "updated_at": "2026-12-10 06:45:10 WITA"
+    "updated_at": "2026-12-11 06:45:09 WITA"
   },
   "rooms": [
     {
@@ -265,7 +265,7 @@
       "status_label": "Riset US/Global Live",
       "done_today": 1,
       "target_today": 1,
-      "current_task": "Memantau YouTube US & Google Trends US (boomer esiason, nasdaq composite, sheriff country spinoff news, 9th circuit venezuelan tps ruling) untuk DeadFrame, Hollow Frame, & WildLogic (100% EN).",
+      "current_task": "Memantau YouTube US & Google Trends US (temporary protected status lebanon ended, cboe volatility index, real sociedad contra torreense, dolar a peso) untuk DeadFrame, Hollow Frame, & WildLogic (100% EN).",
       "accent": "#3b82f6"
     },
     {
@@ -278,7 +278,7 @@
       "status_label": "Riset Indonesia Live",
       "done_today": 1,
       "target_today": 1,
-      "current_task": "Memantau tren konten Indonesia (borussia dortmund vs inter milan standings, liverpool f.c. vs fc porto standings, jakub kiwior, nicolò tresoldi) untuk FB Kaya Studio, IG @kaya.studio26, & Threads.",
+      "current_task": "Memantau tren konten Indonesia (sint-truidense vv vs ajax, bpjs ketenagakerjaan, getafe vs inter club d'escaldes, cruz azul) untuk FB Kaya Studio, IG @kaya.studio26, & Threads.",
       "accent": "#ec4899"
     },
     {
@@ -830,7 +830,7 @@
       "subs": 1390,
       "delta_subs": 0,
       "views": 44250,
-      "videos": 156
+      "videos": 157
     },
     {
       "key": "UCNq0apoZrRa7NAzImmNA7mw",
@@ -854,7 +854,7 @@
       "subs": 8,
       "delta_subs": 0,
       "views": 6534,
-      "videos": 29
+      "videos": 30
     },
     {
       "key": "ig_kayastudio",
