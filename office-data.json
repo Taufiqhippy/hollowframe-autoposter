@@ -2,7 +2,7 @@
   "office_name": "Kantor Ai - Bebas Kreasi",
   "tagline": "Pusat Kendali Otomatisasi Multi-Channel & Tim Karyawan AI",
   "date": "2026-12-15",
-  "updated_at": "15 Dec 2026, 17:06 WITA",
+  "updated_at": "15 Dec 2026, 18:07 WITA",
   "summary": {
     "total_slots": 36,
     "total_done": 4,
@@ -829,15 +829,15 @@
       "name": "YT: DeadFrame Comics",
       "subs": 1390,
       "delta_subs": 0,
-      "views": 44729,
-      "videos": 170
+      "views": 44728,
+      "videos": 171
     },
     {
       "key": "UCNq0apoZrRa7NAzImmNA7mw",
       "name": "YT: Hollow Frame",
       "subs": 3,
       "delta_subs": 0,
-      "views": 1295,
+      "views": 1302,
       "videos": 34
     },
     {
