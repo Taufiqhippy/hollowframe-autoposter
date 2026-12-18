@@ -2,7 +2,7 @@
   "office_name": "Kantor Ai - Bebas Kreasi",
   "tagline": "Pusat Kendali Otomatisasi Multi-Channel & Tim Karyawan AI",
   "date": "2026-12-18",
-  "updated_at": "18 Dec 2026, 10:15 WITA",
+  "updated_at": "18 Dec 2026, 11:16 WITA",
   "summary": {
     "total_slots": 36,
     "total_done": 2,
@@ -845,15 +845,15 @@
       "name": "YT: WildLogic",
       "subs": 2,
       "delta_subs": 0,
-      "views": 6815,
+      "views": 6818,
       "videos": 45
     },
     {
       "key": "UCNWJYI4-oRGUGf2WzEmV-gg",
       "name": "YT: Racun Belanja",
-      "subs": 12,
-      "delta_subs": 2,
-      "views": 13121,
+      "subs": 11,
+      "delta_subs": 1,
+      "views": 13120,
       "videos": 51
     },
     {
