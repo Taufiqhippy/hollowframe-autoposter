@@ -2,7 +2,7 @@
   "office_name": "Kantor Ai - Bebas Kreasi",
   "tagline": "Pusat Kendali Otomatisasi Multi-Channel & Tim Karyawan AI",
   "date": "2026-12-21",
-  "updated_at": "21 Dec 2026, 06:28 WITA",
+  "updated_at": "21 Dec 2026, 07:29 WITA",
   "summary": {
     "total_slots": 36,
     "total_done": 0,
@@ -75,20 +75,20 @@
   },
   "trends_live": {
     "us_keywords": [
-      "joe milton iii",
-      "jalen hurts",
-      "smu basketball",
-      "nfl games today",
-      "fox",
-      "eagles quarterback"
+      "pat bryant",
+      "javonte williams",
+      "washington wizards",
+      "referee asks panthers fans stop booing",
+      "aaron donald",
+      "afc standings"
     ],
     "id_keywords": [
-      "fc barcelona vs real sociedad standings",
-      "kompas",
-      "as roma vs juventus fc standings",
-      "rektor",
-      "joan garcia",
-      "linimasa fc barcelona vs real sociedad"
+      "cuaca hari ini",
+      "nets vs wizards",
+      "prakiraan cuaca",
+      "deportivo de la coruna vs real madrid standings",
+      "rams vs cowboys",
+      "hasil liga spanyol"
     ],
     "top_products": [
       {
@@ -122,7 +122,7 @@
         "score": 105
       }
     ],
-    "updated_at": "2026-12-20 06:45:09 WITA"
+    "updated_at": "2026-12-21 06:45:08 WITA"
   },
   "rooms": [
     {
@@ -265,7 +265,7 @@
       "status_label": "Riset US/Global Live",
       "done_today": 1,
       "target_today": 1,
-      "current_task": "Memantau YouTube US & Google Trends US (joe milton iii, jalen hurts, smu basketball, nfl games today) untuk DeadFrame, Hollow Frame, & WildLogic (100% EN).",
+      "current_task": "Memantau YouTube US & Google Trends US (pat bryant, javonte williams, washington wizards, referee asks panthers fans stop booing) untuk DeadFrame, Hollow Frame, & WildLogic (100% EN).",
       "accent": "#3b82f6"
     },
     {
@@ -278,7 +278,7 @@
       "status_label": "Riset Indonesia Live",
       "done_today": 1,
       "target_today": 1,
-      "current_task": "Memantau tren konten Indonesia (fc barcelona vs real sociedad standings, kompas, as roma vs juventus fc standings, rektor) untuk FB Kaya Studio, IG @kaya.studio26, & Threads.",
+      "current_task": "Memantau tren konten Indonesia (cuaca hari ini, nets vs wizards, prakiraan cuaca, deportivo de la coruna vs real madrid standings) untuk FB Kaya Studio, IG @kaya.studio26, & Threads.",
       "accent": "#ec4899"
     },
     {
