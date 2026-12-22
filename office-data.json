@@ -2,12 +2,12 @@
   "office_name": "Kantor Ai - Bebas Kreasi",
   "tagline": "Pusat Kendali Otomatisasi Multi-Channel & Tim Karyawan AI",
   "date": "2026-12-23",
-  "updated_at": "23 Dec 2026, 06:38 WITA",
+  "updated_at": "23 Dec 2026, 07:38 WITA",
   "summary": {
     "total_slots": 36,
-    "total_done": 0,
-    "total_pending": 36,
-    "completion_pct": 0,
+    "total_done": 1,
+    "total_pending": 35,
+    "completion_pct": 3,
     "active_employees": 13,
     "open_slots": 1
   },
@@ -16,7 +16,7 @@
     "greeting": "Selamat bekerja, Bos Taufiq! Berikut laporan live kondisi Kantor Ai - Bebas Kreasi hari ini.",
     "report": [
       "Data live tersinkron: DeadFrame Comics saat ini memiliki 1,390 subscribers, seluruh 4 channel YouTube + IG + FB terpantau real-time.",
-      "Hari ini (2026-12-23) tercatat 0 dari 36 slot jadwal sudah selesai tayang, dan 36 slot masih antre / belum dikerjakan.",
+      "Hari ini (2026-12-23) tercatat 1 dari 36 slot jadwal sudah selesai tayang, dan 35 slot masih antre / belum dikerjakan.",
       "Karyawan baru Sora AI (Ruang Copywriter & Caption) resmi aktif menulis hook, deskripsi SEO, hashtag, & CTA Affiliate untuk semua channel.",
       "Ruang Studio Audio TTS (VoxLab 3.8 / Reno AI) berjalan 100% stabil di gemini-3.8-flash-tts tanpa error 504."
     ],
@@ -75,20 +75,20 @@
   },
   "trends_live": {
     "us_keywords": [
-      "court",
-      "phil mickelson",
-      "richard portnow",
-      "boise state basketball",
-      "athletic bilbao vs real betis standings",
-      "vanderbilt basketball"
+      "sydney sweeney",
+      "cooper flagg stats",
+      "ole miss basketball",
+      "gta 6 story expansion rumors",
+      "nancy walton laurie",
+      "full moon tonight"
     ],
     "id_keywords": [
-      "chelsea f.c. vs aston villa standings",
+      "kalender desember 2026",
+      "mauricio pochettino",
       "msci",
-      "ipswich town f.c.",
-      "klasemen chelsea vs aston villa",
-      "iñaki williams",
-      "porto fc"
+      "romano floriani mussolini",
+      "menteri kehakiman",
+      "suahasil nazara"
     ],
     "top_products": [
       {
@@ -122,7 +122,7 @@
         "score": 105
       }
     ],
-    "updated_at": "2026-12-22 06:45:09 WITA"
+    "updated_at": "2026-12-23 06:45:09 WITA"
   },
   "rooms": [
     {
@@ -146,7 +146,7 @@
       "avatar": "🎙️",
       "status": "online",
       "status_label": "Gemini 3.8 TTS Aktif",
-      "done_today": 0,
+      "done_today": 1,
       "target_today": 24,
       "current_task": "Memproduksi audio WAV natural lalu mengantarkannya langsung ke ruangan DeadFrame, Hollow Frame, WildLogic, & Racun Belanja.",
       "accent": "#a855f7"
@@ -185,7 +185,7 @@
       "avatar": "✍️",
       "status": "online",
       "status_label": "Karyawan Baru Aktif",
-      "done_today": 0,
+      "done_today": 1,
       "target_today": 36,
       "current_task": "Menulis judul, deskripsi SEO, CTA link katalog/SociaBuzz, & hashtag lalu mengantarkannya ke tiap divisi.",
       "accent": "#14b8a6"
@@ -197,8 +197,8 @@
       "role": "Produser DeadFrame Comics (YT) + IG @kaya.studio26",
       "avatar": "🎬",
       "status": "working",
-      "status_label": "0/6 Hari Ini",
-      "done_today": 0,
+      "status_label": "1/6 Hari Ini",
+      "done_today": 1,
       "target_today": 6,
       "current_task": "Live 1,390 subs! Terakhir tayang: DF_ZOMBIE_P3 (YT + IG). Antre: Shorts P4 & 2x Long-Form 16:9.",
       "accent": "#ef4444"
@@ -265,7 +265,7 @@
       "status_label": "Riset US/Global Live",
       "done_today": 1,
       "target_today": 1,
-      "current_task": "Memantau YouTube US & Google Trends US (court, phil mickelson, richard portnow, boise state basketball) untuk DeadFrame, Hollow Frame, & WildLogic (100% EN).",
+      "current_task": "Memantau YouTube US & Google Trends US (sydney sweeney, cooper flagg stats, ole miss basketball, gta 6 story expansion rumors) untuk DeadFrame, Hollow Frame, & WildLogic (100% EN).",
       "accent": "#3b82f6"
     },
     {
@@ -278,7 +278,7 @@
       "status_label": "Riset Indonesia Live",
       "done_today": 1,
       "target_today": 1,
-      "current_task": "Memantau tren konten Indonesia (chelsea f.c. vs aston villa standings, msci, ipswich town f.c., klasemen chelsea vs aston villa) untuk FB Kaya Studio, IG @kaya.studio26, & Threads.",
+      "current_task": "Memantau tren konten Indonesia (kalender desember 2026, mauricio pochettino, msci, romano floriani mussolini) untuk FB Kaya Studio, IG @kaya.studio26, & Threads.",
       "accent": "#ec4899"
     },
     {
@@ -352,9 +352,9 @@
         "youtube_deadframe",
         "instagram_kayastudio"
       ],
-      "status": "pending",
-      "ref_id": "",
-      "link": ""
+      "status": "done",
+      "ref_id": "DF_CRIMSONMETRO20_P1",
+      "link": "https://youtube.com/shorts/gNzaFv3-3yg"
     },
     {
       "no": 2,
@@ -830,7 +830,7 @@
       "subs": 1390,
       "delta_subs": 0,
       "views": 44793,
-      "videos": 191
+      "videos": 192
     },
     {
       "key": "UCNq0apoZrRa7NAzImmNA7mw",
@@ -854,7 +854,7 @@
       "subs": 12,
       "delta_subs": 0,
       "views": 15489,
-      "videos": 65
+      "videos": 66
     },
     {
       "key": "ig_kayastudio",
@@ -862,7 +862,7 @@
       "subs": 1,
       "delta_subs": 0,
       "views": 3,
-      "videos": 33
+      "videos": 34
     },
     {
       "key": "fb_kayastudio",
